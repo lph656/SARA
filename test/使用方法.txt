@@ -1,0 +1,9 @@
+sh run_wise_editing_repeat_1.sh 0 1 medversa_500set ./outputs_repeat
+sh run_wise_editing_repeat_2.sh 1 10 medversa_500set ./outputs_repeat
+sh run_wise_editing_repeat_3.sh 2 50 medversa_500set ./outputs_repeat
+sh run_wise_editing_repeat_4.sh 3 100 medversa_500set ./outputs_repeat
+
+sh run_wise_editing_repeat_1.sh 0 1 medcf++_500set ./outputs_repeat
+sh run_wise_editing_repeat_2.sh 1 10 medcf++_500set ./outputs_repeat
+sh run_wise_editing_repeat_3.sh 2 50 medcf++_500set ./outputs_repeat
+sh run_wise_editing_repeat_4.sh 3 100 medcf++_500set ./outputs_repeat
